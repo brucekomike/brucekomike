@@ -67,11 +67,6 @@ I build practical tooling for infrastructure, documentation, automation, and app
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Documentation systems</h3>
-      <p><a href="https://github.com/brucekomike/tech">tech</a>, <a href="https://github.com/brucekomike/om101">OM 101</a>, and <a href="https://github.com/brucekomike/frameworker-docs">frameworker-docs</a> turn operational knowledge into searchable Sphinx sites.</p>
-      <sub>Sphinx · Furo · MyST · GitHub Pages</sub>
-    </td>
-    <td width="50%" valign="top">
       <h3>Working style</h3>
       <p>Prefer small command-line tools, reproducible containers, documented operations, and automation that works across macOS and Linux.</p>
       <sub>Automation · documentation · reproducibility</sub>
