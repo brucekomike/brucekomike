@@ -9,6 +9,35 @@ I build practical tooling for infrastructure, documentation, automation, and app
   <img src="https://img.shields.io/badge/Docker-deployment-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
+## Agent Skills
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brucekomike/bk-skills">bk-skills</a></h3>
+      <p>One rolling release bundling every skill below — CI clones each source fresh, records resolved commits for reproducibility, and ships a single install script.</p>
+      <sub>GitHub Actions · rolling release · reproducible bundles</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brucekomike/memory-offload-skill">memory-offload</a></h3>
+      <p>Keeps an agent's always-on context small: lookup memory migrates into a shared, client-neutral knowledge root with a greppable index and anchored sections; behavioral rules stay loaded.</p>
+      <sub>agent memory · knowledge base · context budget</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Workspace stewardship</h3>
+      <p><a href="https://github.com/brucekomike/mission-kickoff-skill">mission-kickoff</a> (state survey and task bootstrap), <a href="https://github.com/brucekomike/workspace-clean-skill">workspace-clean</a> (approved commits/merges/pushes), <a href="https://github.com/brucekomike/workspace-qa-skill">workspace-qa</a> (read-only quality pass), and <a href="https://github.com/brucekomike/push-skill">push</a> (post-feature push signal).</p>
+      <sub>git stewardship · QA · approval-gated automation</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Nextcloud &amp; safety</h3>
+      <p><a href="https://github.com/brucekomike/deck-skill">deck</a> (kanban boards), <a href="https://github.com/brucekomike/collective-skill">collective</a> (group wikis), and <a href="https://github.com/brucekomike/repo-sanitize-skill">repo-sanitize</a> (secret/PII scanning before publication).</p>
+      <sub>Nextcloud API · Deck · Collectives · sanitization</sub>
+    </td>
+  </tr>
+</table>
+
 ## Operations and Infrastructure
 
 <table>
@@ -32,8 +61,8 @@ I build practical tooling for infrastructure, documentation, automation, and app
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/brucekomike/backup-scripts">backup-scripts</a></h3>
-      <p>Remote backup helpers using SSH and rsync, including configured file backups and MariaDB dumps.</p>
-      <sub>SSH · rsync · MariaDB</sub>
+      <p>SSH/rsync fleet backups: scheduled unattended runs, PostgreSQL and MariaDB dumps, docker-volume capture with exclusion rules, and hermetic test suites.</p>
+      <sub>SSH · rsync · cron · pg_dumpall · tests</sub>
     </td>
   </tr>
   <tr>
@@ -44,8 +73,8 @@ I build practical tooling for infrastructure, documentation, automation, and app
     </td>
     <td width="50%" valign="top">
       <h3>Network and service tooling</h3>
-      <p><a href="https://github.com/brucekomike/frp-ct">frp-ct</a>, <a href="https://github.com/brucekomike/ha-om">HAProxy guides</a>, <a href="https://github.com/brucekomike/expand-mediawiki">MediaWiki images</a>, and <a href="https://github.com/brucekomike/nginx-log-analizer">Nginx Log Analyzer</a>.</p>
-      <sub>FRP · HAProxy · MediaWiki · Python CLI</sub>
+      <p><a href="https://github.com/brucekomike/frp-ct">frp-ct</a>, <a href="https://github.com/brucekomike/expand-mediawiki">MediaWiki images</a>, and <a href="https://github.com/brucekomike/nginx-log-analizer">Nginx Log Analyzer</a>.</p>
+      <sub>FRP · MediaWiki · Python CLI</sub>
     </td>
   </tr>
 </table>
@@ -60,12 +89,17 @@ I build practical tooling for infrastructure, documentation, automation, and app
       <sub>Bash · GNU getopt · shell modules</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/brucekomike/straper">straper</a></h3>
-      <p>A framework extension for extracting repository workspaces, cloning or updating collections, rolling releases, and generating repo manifests.</p>
-      <sub>Git · Bash · workspace automation</sub>
+      <h3><a href="https://github.com/brucekomike/vibe-station">vibe-station</a></h3>
+      <p>Reproducible workstation toolchains across Ubuntu, Windows and macOS: setups in one half, development/delivery workflows and policies in the other, every page proving its install.</p>
+      <sub>Sphinx · MyST · cross-platform toolchains</sub>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brucekomike/furo-embeded">furo-embeded</a></h3>
+      <p>A Furo-based Sphinx template with embedded dark landing page, language and version selectors, and a GitHub Pages enable helper.</p>
+      <sub>Sphinx · Furo · GitHub Pages</sub>
+    </td>
     <td width="50%" valign="top">
       <h3>Working style</h3>
       <p>Prefer small command-line tools, reproducible containers, documented operations, and automation that works across macOS and Linux.</p>
